@@ -1,0 +1,15 @@
+---
+layout: default
+title: Writing
+permalink: /writing/
+---
+<h1>Writing</h1>
+<p>Weekly notes on what I worked on, learned and keep wondering about.</p>
+{% if site.posts.size == 0 %}<p class="empty">Nothing here yet.</p>{% endif %}
+{% for post in site.posts %}
+<details{% if forloop.first %} open{% endif %}>
+  <summary>{{ post.title }} <span class="date">{{ post.date | date: "%-d %b %Y" }}</span></summary>
+  {{ post.content }}
+  <p><a href="{{ post.url | relative_url }}">Link to this entry</a></p>
+</details>
+{% endfor %}

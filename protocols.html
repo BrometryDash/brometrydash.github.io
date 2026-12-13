@@ -1,0 +1,15 @@
+---
+layout: default
+title: Protocols
+permalink: /protocols/
+---
+<h1>Protocols</h1>
+<p>Lab methods I use, with materials, steps and troubleshooting notes.</p>
+{% assign list = site.protocols | sort: "title" %}
+{% if list.size == 0 %}<p class="empty">Nothing here yet.</p>{% endif %}
+{% for p in list %}
+<details>
+  <summary>{{ p.title }} <span class="date">updated {{ p.updated | date: "%-d %b %Y" }}</span></summary>
+  {{ p.content }}
+</details>
+{% endfor %}

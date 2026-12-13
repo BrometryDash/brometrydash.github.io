@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Remove the next line when you want search engines to list the site -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F3F6F4">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<header><div class="bar">
+  <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav>
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/writing/' | relative_url }}">Writing</a>
+    <a href="{{ '/research/' | relative_url }}">Research</a>
+    <a href="{{ '/protocols/' | relative_url }}">Protocols</a>
+    <a href="{{ '/others/' | relative_url }}">Others</a>
+  </nav>
+</div></header>
+<main>{{ content }}</main>
+<script src="{{ '/assets/site.js' | relative_url }}"></script>
+</body>
+</html>

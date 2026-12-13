@@ -1,0 +1,13 @@
+title: Prithwish Pathak
+description: Regeneration biology, research notes and weekly writing
+timezone: Asia/Kolkata
+permalink: /writing/:year/:month/:day/:title/
+collections:
+  protocols:
+    output: false
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
